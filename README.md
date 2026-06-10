@@ -1,6 +1,6 @@
 # StudyAI – Assistant intelligent de révision personnalisé
 
-## Résumé
+##Résumé
 
 StudyAI est une idée de projet d’intelligence artificielle qui aide les étudiants à mieux réviser en analysant leurs erreurs et en proposant des exercices adaptés à leur niveau. L’objectif est de personnaliser l’apprentissage afin d’améliorer les résultats et l’efficacité des révisions.
 
